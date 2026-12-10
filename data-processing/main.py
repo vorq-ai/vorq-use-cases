@@ -10,7 +10,7 @@ from pathlib import Path
 
 import vorq
 
-MODEL = "stepfun-ai/step-5-preview:nvfp4"
+MODEL = "moonshotai/kimi-k3.1-pro:mxfp4"
 SLA = "batch"  # one pass over a corpus, nobody waiting on a single row
 RUNS = 2  # answers per document; agreement between them is the confidence signal
 

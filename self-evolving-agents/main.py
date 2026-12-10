@@ -8,7 +8,7 @@ from pathlib import Path
 
 import vorq
 
-MODEL = "stepfun-ai/step-5-preview:nvfp4"
+MODEL = "moonshotai/kimi-k3.1-pro:mxfp4"
 SLA = "async"  # each generation is built from the previous one's scores
 
 GENERATIONS = 3

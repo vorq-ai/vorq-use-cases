@@ -10,7 +10,7 @@ from pathlib import Path
 import httpx
 import vorq
 
-MODEL = "stepfun-ai/step-5-preview:nvfp4"
+MODEL = "moonshotai/kimi-k3.1-pro:mxfp4"
 SLA = "async"  # rounds chain: each one is built from the answers of the last
 
 BREADTH = 4  # sub-questions from the plan
