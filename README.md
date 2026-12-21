@@ -1,9 +1,10 @@
 # VORQ use cases
 
-Runnable Python examples for the workloads VORQ is built for: high-volume,
-latency-tolerant inference on open-weight models, paid per job from your own wallet.
-Each folder is one use case, stands alone, and uses the [`vorq`](https://pypi.org/project/vorq/)
-client SDK.
+Runnable examples for the workloads VORQ is built for: high-volume, latency-tolerant
+inference on open-weight models, paid per job from your own wallet, and interactive work on
+uncensored models. Each folder is one use case and stands alone. The Python examples use the
+[`vorq`](https://pypi.org/project/vorq/) client SDK; the coding example uses the
+[OpenCode plugin](https://www.npmjs.com/package/@vorq-ai/opencode-plugin).
 
 | Example | What it does | SLA tier |
 |---|---|---|
@@ -13,6 +14,7 @@ client SDK.
 | [synthetic-data](./synthetic-data/) | Generates, scores and filters fine-tuning conversations | Async |
 | [media-generation](./media-generation/) | Fans out a file of renders and downloads the outputs | Batch |
 | [data-processing](./data-processing/) | Classifies, tags and extracts fields from a corpus in one batch | Batch |
+| [security-audit](./security-audit/) | An OpenCode session audits a codebase for vulnerabilities on an uncensored model | Sync |
 
 ## Get started
 
@@ -29,15 +31,17 @@ uv run main.py                    # or: pip install vorq && python main.py
 VORQ runs on Base and jobs are paid in USDC on Base. Buy or withdraw USDC to the Base network,
 or bridge it. You need no ETH; the network pays the gas.
 
-## Two tiers
+## Three tiers
 
 - **Async** finishes within minutes, an hour at the latest. Use it when the next step waits on the answer:
   agents, chained pipelines, anything that runs in rounds.
 - **Batch** takes from minutes to several hours, a day at the latest, at the lowest
   price. Use it for a single pass over a
   lot of work that nobody is waiting on.
+- **Sync** streams the answer as it is written, from a provider's OpenAI-compatible endpoint,
+  paid from a prepaid balance. Use it when a person or a coding agent is waiting on each reply.
 
-Every example is one short `main.py` with its tier, model and sizes written at the top.
+Every Python example is one short `main.py` with its tier, model and sizes written at the top.
 They follow the happy path only, to keep the idea readable: add your own error handling
 before running them at scale.
 
