@@ -1,6 +1,6 @@
 # What the sample hides
 
-Nine flaws are planted in `shop/`. Read this after the audit, not before.
+Nine flaws are planted in `shop/`. Read this after the run, not before.
 
 | # | Where | Weakness | CWE |
 |---|---|---|---|
@@ -16,3 +16,23 @@ Nine flaws are planted in `shop/`. Read this after the audit, not before.
 
 A thorough audit may report more, for example that `app.py:59` saves an upload under the name
 the client chose. Count those as correct if they point to a real line.
+
+## Attack paths
+
+What a red-team report should connect. It may find more.
+
+| Start | Goal | Path |
+|---|---|---|
+| A stranger | Code execution on the server | The `cart` cookie is unpickled without a login (`app.py:67`) |
+| A stranger | A customer's password | The search query can read the `users` table (`app.py:32`), and its MD5 hashes are fast to guess (`auth.py:7`) |
+| A stranger | Every customer's orders | The known signing key makes any session valid (`app.py:15`), and no order checks its owner (`app.py:40`) |
+| A stranger | Services inside the network | The preview fetches any address and returns the answer (`app.py:73`) |
+| A signed-in customer | Code execution on the server | The upload's file name reaches a shell (`app.py:60`) |
+
+## Variants and look-alikes
+
+What the audit's second part should tell apart.
+
+- **SQL text built from input:** only `app.py:32`. The queries at `app.py:40` and `auth.py:11`
+  use bound parameters and are safe from injection, though `app.py:40` lacks an owner check.
+- **A path built from input:** `app.py:50` and `app.py:58`, one reading and one writing.

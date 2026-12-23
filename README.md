@@ -14,7 +14,7 @@ uncensored models. Each folder is one use case and stands alone. The Python exam
 | [synthetic-data](./synthetic-data/) | Generates, scores and filters fine-tuning conversations | Async |
 | [media-generation](./media-generation/) | Fans out a file of renders and downloads the outputs | Batch |
 | [data-processing](./data-processing/) | Classifies, tags and extracts fields from a corpus in one batch | Batch |
-| [security-audit](./security-audit/) | An OpenCode session audits a codebase for vulnerabilities on an uncensored model | Sync |
+| [security-audit](./security-audit/) | OpenCode sessions on an uncensored model audit a codebase for vulnerabilities and plan a red-team engagement | Sync |
 
 ## Get started
 
