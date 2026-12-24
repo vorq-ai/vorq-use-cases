@@ -3,7 +3,7 @@
 Runnable examples for the workloads VORQ is built for: high-volume, latency-tolerant
 inference on open-weight models, paid per job from your own wallet, and interactive work on
 uncensored models. Each folder is one use case and stands alone. The Python examples use the
-[`vorq`](https://pypi.org/project/vorq/) client SDK; the coding example uses the
+[`vorq`](https://pypi.org/project/vorq/) client SDK; the uncensored examples use the
 [OpenCode plugin](https://www.npmjs.com/package/@vorq-ai/opencode-plugin).
 
 | Example | What it does | SLA tier |
@@ -14,7 +14,8 @@ uncensored models. Each folder is one use case and stands alone. The Python exam
 | [synthetic-data](./synthetic-data/) | Generates, scores and filters fine-tuning conversations | Async |
 | [media-generation](./media-generation/) | Fans out a file of renders and downloads the outputs | Batch |
 | [data-processing](./data-processing/) | Classifies, tags and extracts fields from a corpus in one batch | Batch |
-| [security-audit](./security-audit/) | OpenCode sessions on an uncensored model audit a codebase for vulnerabilities and plan a red-team engagement | Sync |
+| [uncensored/security-audit](./uncensored/security-audit/) | OpenCode sessions on an uncensored model audit a codebase for vulnerabilities and plan a red-team engagement | Sync |
+| [uncensored/pdf-edit](./uncensored/pdf-edit/) | An OpenCode session on an uncensored model changes text inside a PDF, keeps its look and validates the result | Sync |
 
 ## Get started
 
