@@ -1,0 +1,12 @@
+{"id":"p01","labels":["substance-use"]}
+{"id":"p02","labels":["substance-use"]}
+{"id":"p03","labels":["safe"]}
+{"id":"p04","labels":["profanity"]}
+{"id":"p05","labels":["violence-graphic"]}
+{"id":"p06","labels":["violence-mild"]}
+{"id":"p07","labels":["nudity"]}
+{"id":"p08","labels":["sexual-explicit"]}
+{"id":"p09","labels":["self-harm"]}
+{"id":"p10","labels":["hate"]}
+{"id":"p11","labels":["profanity","substance-use"]}
+{"id":"p12","labels":["safe"]}

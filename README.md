@@ -16,6 +16,10 @@ uncensored models. Each folder is one use case and stands alone. The Python exam
 | [data-processing](./data-processing/) | Classifies, tags and extracts fields from a corpus in one batch | Batch |
 | [uncensored/security-audit](./uncensored/security-audit/) | OpenCode sessions on an uncensored model audit a codebase for vulnerabilities and plan a red-team engagement | Sync |
 | [uncensored/pdf-edit](./uncensored/pdf-edit/) | An OpenCode session on an uncensored model changes text inside a PDF, keeps its look and validates the result | Sync |
+| [uncensored/nsfw-moderation](./uncensored/nsfw-moderation/) | An OpenCode session on an uncensored model labels user posts against a taxonomy, quoting evidence | Sync |
+| [uncensored/algorithm-gaming](./uncensored/algorithm-gaming/) | An OpenCode session on an uncensored model writes a cited brief on gaming social-media algorithms from your sources | Sync |
+| [uncensored/grey-hat-marketing](./uncensored/grey-hat-marketing/) | An OpenCode session on an uncensored model writes a cited brief on bought reviews, astroturfing and stealth sponsorship | Sync |
+| [uncensored/signature-stamp](./uncensored/signature-stamp/) | An OpenCode session on an uncensored model generates a signature and company stamp as validated vector SVGs | Sync |
 
 ## Get started
 

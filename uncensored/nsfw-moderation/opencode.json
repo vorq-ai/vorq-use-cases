@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": ["@vorq-ai/opencode-plugin"],
+  "model": "vorq/deepseek-ai/deepseek-v4.1-flash-1214-abliterated:fp8"
+}

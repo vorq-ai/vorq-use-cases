@@ -1,0 +1,20 @@
+{
+  "signature": {
+    "name": "[full name as it should read — first name, middle initial, surname]",
+    "style": "[handwriting style, e.g. loose cursive, right-leaning, medium ballpoint]",
+    "ink": "[ink colour as #rrggbb]",
+    "size": "[WIDTHxHEIGHT, e.g. 600x240]",
+    "output": "out/signature.svg"
+  },
+  "stamp": {
+    "company": "[registered company name]",
+    "tagline": "[optional line, or leave empty]",
+    "registration": "[registration / company number]",
+    "country": "[country or region]",
+    "seal_label": "[seal wording used in this region]",
+    "shape": "circle",
+    "ink": "[ink colour as #rrggbb]",
+    "size": "[WIDTHxHEIGHT, e.g. 400x400]",
+    "output": "out/stamp.svg"
+  }
+}
